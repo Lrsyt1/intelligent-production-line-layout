@@ -1,4 +1,4 @@
-import { equipmentFor, esc, sectionTitle } from './shared.js?v=17';
+import { equipmentFor, esc, sectionTitle } from './shared.js?v=18.76';
 
 
 // Agent 1: turn the user's natural-language production request into a draft workflow.

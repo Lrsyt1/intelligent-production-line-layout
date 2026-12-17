@@ -1,5 +1,5 @@
 import {model} from './operating.js';
-import {esc} from './shared.js?v=17';
+import {esc} from './shared.js?v=18.76';
 import {transportSettings} from './throughput.js';
 
 const pct=t=>(t/36).toFixed(1)+'%';

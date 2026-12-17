@@ -5,8 +5,8 @@ import {comparisonMarkup} from './rating.js';
 import {linkControls} from './links.js';
 import {improve,optimizerPanel} from './optimizer.js';
 import {inspectSpace,paintIssues} from './audit.js';
-import {esc} from './shared.js?v=17';
-import {evaluatePositions,scoreLayouts} from './layoutGenerationAgent.js?v=17';
+import {esc} from './shared.js?v=18.76';
+import {evaluatePositions,scoreLayouts} from './layoutGenerationAgent.js?v=18.76';
 
 export function editorPanel(s) {
   const layout=s.layouts[s.picked], ps=layout.placements, e=s.edit;

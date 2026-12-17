@@ -1,6 +1,6 @@
 import {groupItem,capacityRows,deviceCount} from './capacity.js';
 import {checkLine} from './processRules.js';
-import { esc, sectionTitle } from './shared.js?v=17';
+import { esc, sectionTitle } from './shared.js?v=18.76';
 
 export function renderEquipmentPage(state,manager="",blocked=false) {
   const flags=checkLine(state).blocking;

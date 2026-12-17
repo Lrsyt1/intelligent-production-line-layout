@@ -1,6 +1,6 @@
 import {machineSpec,validateSpec} from './spatial.js';
 import {attachModel} from './modelFields.js';
-import {esc} from './shared.js?v=17';
+import {esc} from './shared.js?v=18.76';
 const inventoryKey='lineflow.equipment.1';
 export function parseDevice(item){
   const {id,name,step,w,h,c,cycle,cost}=item;

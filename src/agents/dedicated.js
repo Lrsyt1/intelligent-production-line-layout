@@ -1,5 +1,5 @@
 import {spans,conflict} from './dispatch.js';
-import {esc} from './shared.js?v=17';
+import {esc} from './shared.js?v=18.76';
 
 // Only contested routes need admission control. A gate is a single resource
 // even when two lines approach different sides of the same corner opening.

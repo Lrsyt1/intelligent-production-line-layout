@@ -1,5 +1,5 @@
 import {checkLabel} from './inspection.js';
-import {esc} from './shared.js?v=17';
+import {esc} from './shared.js?v=18.76';
 import {boxOf,hits} from './site.js';
 const metres=v=>Number(v.toFixed(5))+' m';
 export function inspectSpace(s,ps){

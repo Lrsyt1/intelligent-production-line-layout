@@ -1,8 +1,8 @@
 import {reviewPanel} from './layoutChecks.js';
 import {formulaNote} from './rating.js';
 import {checkLine,processBlocks} from './processRules.js';
-import { esc, sectionTitle } from './shared.js?v=17';
-import { preference, recommendation, renderLayoutSVG } from './layoutGenerationAgent.js?v=17';
+import { esc, sectionTitle } from './shared.js?v=18.76';
+import { preference, recommendation, renderLayoutSVG } from './layoutGenerationAgent.js?v=18.76';
 
 // Agent 4: compare candidate layouts against the current evaluation indicators.
 export function canConfirm(state) {

@@ -1,6 +1,6 @@
 import {clearProjectRuns} from './records.js';
 import {rackPlan,rackControls} from './racks.js';
-import {esc} from './shared.js?v=17';
+import {esc} from './shared.js?v=18.76';
 
 export function readCapacity(data){
   if(data==null)return undefined;

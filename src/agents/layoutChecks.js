@@ -2,7 +2,7 @@ import {installation,checkLabel} from './inspection.js';
 import {showRecords} from './records.js';
 import {validStages} from './ledger.js';
 import {checkSpace} from './clearance.js';
-import {esc} from './shared.js?v=17';
+import {esc} from './shared.js?v=18.76';
 
 // Rebuild the derived checks from the original plan issues, never from a saved score.
 export function combineChecks(state,layout){

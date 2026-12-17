@@ -1,6 +1,6 @@
 import {freightErrors,freightPanel,sampleZones,viaStore,segments,vehiclePose,cargoText} from './freight.js';
 import {branchSVG} from './branches.js';
-import {esc} from './shared.js?v=17';
+import {esc} from './shared.js?v=18.76';
 import {facilityLayer} from './site.js';
 import {relationsOf} from './relations.js';
 

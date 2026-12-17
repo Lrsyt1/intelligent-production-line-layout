@@ -1,6 +1,6 @@
 import {model} from './operating.js';
 import {clearProjectRuns} from './records.js';
-import {esc} from './shared.js?v=17';
+import {esc} from './shared.js?v=18.76';
 
 export function fleetAdvice(host,s,render){
   const layout=s.layouts[s.picked];

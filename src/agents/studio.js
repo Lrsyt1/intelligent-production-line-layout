@@ -1,7 +1,7 @@
 import {reviewCount} from './layoutChecks.js';
 import {bindSimulation} from './simulation.js';
 import {mapNavigation} from './machineView.js';
-import {esc} from './shared.js?v=17';
+import {esc} from './shared.js?v=18.76';
 import {facilityLayer} from './site.js';
 
 export function arrangeStudio(app,s,save,render){

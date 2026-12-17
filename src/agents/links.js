@@ -1,5 +1,5 @@
 import {attachBranches} from './branches.js';
-import {transferRoute} from './materialRouting.js?v=17';
+import {transferRoute} from './materialRouting.js?v=18.76';
 
 const sideNames=['右','下','左','上'];
 const modes={belt:'传送带',arm:'机械臂',cart:'转运车'};

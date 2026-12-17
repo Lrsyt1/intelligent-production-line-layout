@@ -2,7 +2,7 @@ import {simulationLines} from './simulation.js';
 import {resetRuns,lineStats} from './throughput.js';
 import {priceList,subtotal} from './investment.js';
 import {ledger} from './ledger.js';
-import {esc} from './shared.js?v=17';
+import {esc} from './shared.js?v=18.76';
 
 const cache=new WeakMap(),hour=3600;
 const pct=x=>(x*100).toFixed(1)+'%';

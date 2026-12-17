@@ -1,8 +1,8 @@
 import {clearRuns} from './records.js';
 import {combineChecks} from './layoutChecks.js';
-import {scoreLayouts} from './layoutGenerationAgent.js?v=17';
+import {scoreLayouts} from './layoutGenerationAgent.js?v=18.76';
 import {checkSpace} from './clearance.js';
-import {esc} from './shared.js?v=17';
+import {esc} from './shared.js?v=18.76';
 
 import {types,counts,attachModel} from './modelFields.js';
 import {metals,motions,machineSpec,hallDefaults} from './machineSpec.js';

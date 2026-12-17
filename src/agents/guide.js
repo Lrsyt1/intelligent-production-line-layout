@@ -1,5 +1,5 @@
-import {esc} from './shared.js?v=17';
-import {analyzeDemand} from './requirementsAgent.js?v=17';
+import {esc} from './shared.js?v=18.76';
+import {analyzeDemand} from './requirementsAgent.js?v=18.76';
 
 export function guideSteps(app,s){
   const q=x=>app.querySelector(x),nav=q('.stages');

@@ -1,4 +1,4 @@
-import {equipmentFor,esc} from './shared.js?v=17';
+import {equipmentFor,esc} from './shared.js?v=18.76';
 
 // Named operations belong to the course templates. Unknown operations need a human review.
 const operationKey=value=>value.normalize('NFKC').replace(/\s/g,'').toLowerCase();

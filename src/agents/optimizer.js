@@ -1,8 +1,8 @@
 import {assess,context} from './operating.js';
 import {linkedMove} from './relations.js';
 import {rating} from './rating.js';
-import {evaluatePositions} from './layoutGenerationAgent.js?v=17';
-import {esc} from './shared.js?v=17';
+import {evaluatePositions} from './layoutGenerationAgent.js?v=18.76';
+import {esc} from './shared.js?v=18.76';
 
 // Keep the reference fixed for an entire run. Re-ranking the three cards happens after acceptance.
 export async function improve(s,initial,progress=()=>true){
